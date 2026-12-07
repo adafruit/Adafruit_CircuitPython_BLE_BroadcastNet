@@ -9,9 +9,9 @@ import adafruit_bmp280
 
 # import adafruit_apds9960.apds9960
 import adafruit_lis3mdl
-import adafruit_lsm6ds
 import adafruit_sht31d
 import board
+from adafruit_lsm6ds.lsm6ds33 import LSM6DS33
 
 import adafruit_ble_broadcastnet
 
@@ -21,7 +21,7 @@ i2c = board.I2C()
 
 # Define sensors:
 # Accelerometer/gyroscope:
-lsm6ds = adafruit_lsm6ds.LSM6DS33(i2c)
+lsm6ds = LSM6DS33(i2c)
 
 # Magnetometer:
 lis3mdl = adafruit_lis3mdl.LIS3MDL(i2c)
